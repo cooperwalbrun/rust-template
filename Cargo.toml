@@ -14,6 +14,14 @@ exclude = ["/.github/*", "/Makefile.toml", "/clippy.toml", "/rustfmt.toml"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+needless_range_loop = "allow"
+manual_range_contains = "allow"
+if_same_then_else = "allow"
+
 [dependencies]
 # If this is a library and not an end-user application, it is recommended to use https://github.com/dtolnay/thiserror
 # If this is an end-user application and not a library, it is recommended to use one of the following:
