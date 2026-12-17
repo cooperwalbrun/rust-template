@@ -18,9 +18,9 @@ exclude = ["/.github/*", "/Makefile.toml", "/clippy.toml", "/rustfmt.toml"]
 unsafe_code = "forbid"
 
 [lints.clippy]
-needless_range_loop = "allow"
-manual_range_contains = "allow"
 if_same_then_else = "allow"
+manual_range_contains = "allow"
+needless_range_loop = "allow"
 
 [dependencies]
 # If this is a library and not an end-user application, it is recommended to use https://github.com/dtolnay/thiserror
